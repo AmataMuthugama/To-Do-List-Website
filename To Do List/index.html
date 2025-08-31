@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>To Do List</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+        <div class="main">
+            <div class="main1">
+                <div class="container1">
+                    <h1>My To-Do List</h1>
+                    <form class="form">
+                        <input type="text" name="task" id="task" class="formbox" placeholder="Enter a task" required>
+                        <input type="date" name="Date" id="date" class="formbox" required>
+                        <input type="submit" value="Add Task" class="formbox1">
+                    </form>
+                </div>
+            </div>
+            <div class="sectionmain">
+                <div class="section1">
+                    <h2>Pending Tasks</h2>
+                    <div id="pendingTasks" class="javacontainer"></div>
+                </div>
+                <div class="section1">
+                    <h2>Completed Tasks</h2>
+                    <div id="completedTasks"></div>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+    </html>
